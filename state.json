@@ -2,19 +2,19 @@
   "strategies": {
     "KO|XLY_close|robust_scaler|trend_reverse_long|L80|T1.35": {
       "signal": 1.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 93.425,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 93.36,
       "reference_shares": 14,
       "entry_price": 96.725,
-      "position_value": 1307.95,
+      "position_value": 1307.04,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.019007283079079396,
-      "dollar_pnl": 27.153261541541994
+      "cumulative_pnl": 0.018334024916424108,
+      "dollar_pnl": 26.191464166320156
     },
     "HWKN|VIX_close|min_max|trend_long|L50|T0.8500000000000016": {
       "signal": 0.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 145.64,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 143.35,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -24,8 +24,8 @@
     },
     "CRWD|VIX_returns|min_max|trend_long|L60|T0.9500000000000017": {
       "signal": 0.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 227.395,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 231.75,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -34,20 +34,20 @@
       "dollar_pnl": -89.88353294212033
     },
     "CRWD|CRWD_XLK_spread|rsi|trend_reverse_long|L39|T35.0": {
-      "signal": 1.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 227.395,
-      "reference_shares": 6,
-      "entry_price": 228.51,
-      "position_value": 1364.3700000000001,
+      "signal": 0.0,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 231.75,
+      "reference_shares": 0,
+      "entry_price": null,
+      "position_value": 0.0,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.034868871855628134,
-      "dollar_pnl": 49.81267407946876
+      "cumulative_pnl": 0.04803346650370746,
+      "dollar_pnl": 68.61923786243923
     },
     "CRWD|XLK_returns|zscore|trend_reverse_long|L180|T-1.5": {
       "signal": 0.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 227.395,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 231.75,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -56,32 +56,32 @@
       "dollar_pnl": -182.89375920209207
     },
     "CRWD|CRWD_XLK_spread|rsi|trend_reverse_long|L37|T35.0": {
-      "signal": 1.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 227.395,
-      "reference_shares": 6,
-      "entry_price": 227.395,
-      "position_value": 1364.3700000000001,
+      "signal": 0.0,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 231.75,
+      "reference_shares": 0,
+      "entry_price": null,
+      "position_value": 0.0,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.014870430700807048,
-      "dollar_pnl": 21.243472429724356
+      "cumulative_pnl": 0.04518637332177902,
+      "dollar_pnl": 64.55196188825575
     },
     "CRWD|CRWD_QQQ_spread|zscore|trend_reverse_long|L40|T-0.75": {
-      "signal": 1.0,
-      "last_bar": "2026-12-14 15:00:00",
-      "last_price": 227.395,
-      "reference_shares": 6,
-      "entry_price": 234.33,
-      "position_value": 1364.3700000000001,
+      "signal": 0.0,
+      "last_bar": "2026-12-15 15:00:00",
+      "last_price": 231.75,
+      "reference_shares": 0,
+      "entry_price": null,
+      "position_value": 0.0,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.3539925802655848,
-      "dollar_pnl": 505.70368609369257
+      "cumulative_pnl": 0.3730926927871922,
+      "dollar_pnl": 532.9895611245603
     }
   },
-  "last_bar": "2026-12-14 15:00:00",
-  "last_daily_summary": "2026-12-14",
+  "last_bar": "2026-12-15 15:00:00",
+  "last_daily_summary": "2026-12-15",
   "started": true,
-  "daily_date": "2026-12-14",
-  "daily_anchor_pnl": 0.0831774996295226,
+  "daily_date": "2026-12-15",
+  "daily_anchor_pnl": 0.08720424851198397,
   "telegram_chat_id": "7055440007"
 }
