@@ -2,19 +2,19 @@
   "strategies": {
     "KO|XLY_close|robust_scaler|trend_reverse_long|L80|T1.35": {
       "signal": 1.0,
-      "last_bar": "2026-12-17 12:00:00",
-      "last_price": 92.82,
+      "last_bar": "2026-12-17 15:00:00",
+      "last_price": 92.815,
       "reference_shares": 14,
       "entry_price": 96.725,
-      "position_value": 1299.48,
+      "position_value": 1299.4099999999999,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.012563013045915006,
-      "dollar_pnl": 17.947161494164295
+      "cumulative_pnl": 0.012510928254287235,
+      "dollar_pnl": 17.872754648981765
     },
     "HWKN|VIX_close|min_max|trend_long|L50|T0.8500000000000016": {
       "signal": 0.0,
-      "last_bar": "2026-12-16 15:00:00",
-      "last_price": 142.95,
+      "last_bar": "2026-12-17 14:00:00",
+      "last_price": 143.1,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -24,8 +24,8 @@
     },
     "CRWD|VIX_returns|min_max|trend_long|L60|T0.9500000000000017": {
       "signal": 0.0,
-      "last_bar": "2026-12-17 12:00:00",
-      "last_price": 241.92,
+      "last_bar": "2026-12-17 15:00:00",
+      "last_price": 241.13,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -35,19 +35,19 @@
     },
     "CRWD|CRWD_XLK_spread|rsi|trend_reverse_long|L39|T35.0": {
       "signal": 0.0,
-      "last_bar": "2026-12-17 12:00:00",
-      "last_price": 241.92,
+      "last_bar": "2026-12-17 15:00:00",
+      "last_price": 241.13,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.06658087742413388,
-      "dollar_pnl": 95.11553917733411
+      "cumulative_pnl": 0.06207563862063034,
+      "dollar_pnl": 88.67948374375764
     },
     "CRWD|XLK_returns|zscore|trend_reverse_long|L180|T-1.5": {
       "signal": 0.0,
-      "last_bar": "2026-12-17 12:00:00",
-      "last_price": 241.92,
+      "last_bar": "2026-12-17 15:00:00",
+      "last_price": 241.13,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -57,8 +57,8 @@
     },
     "CRWD|CRWD_XLK_spread|rsi|trend_reverse_long|L37|T35.0": {
       "signal": 0.0,
-      "last_bar": "2026-12-17 12:00:00",
-      "last_price": 241.92,
+      "last_bar": "2026-12-17 15:00:00",
+      "last_price": 241.13,
       "reference_shares": 0,
       "entry_price": null,
       "position_value": 0.0,
@@ -68,18 +68,18 @@
     },
     "CRWD|CRWD_QQQ_spread|zscore|trend_reverse_long|L40|T-0.75": {
       "signal": 1.0,
-      "last_bar": "2026-12-17 12:00:00",
-      "last_price": 241.92,
+      "last_bar": "2026-12-17 15:00:00",
+      "last_price": 241.13,
       "reference_shares": 5,
       "entry_price": 241.41,
-      "position_value": 1209.6,
+      "position_value": 1205.65,
       "allocated_capital": 1428.5714285714287,
-      "cumulative_pnl": 0.3746052813295061,
-      "dollar_pnl": 535.1504018992945
+      "cumulative_pnl": 0.37134009682219193,
+      "dollar_pnl": 530.4858526031313
     }
   },
-  "last_bar": "2026-12-17 12:00:00",
-  "last_daily_summary": null,
+  "last_bar": "2026-12-17 15:00:00",
+  "last_daily_summary": "2026-12-17",
   "started": true,
   "daily_date": "2026-12-17",
   "daily_anchor_pnl": 0.08618784749269688,
