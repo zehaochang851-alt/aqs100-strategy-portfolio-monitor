@@ -79,9 +79,9 @@
     }
   },
   "last_bar": "2026-12-23 15:00:00",
-  "last_daily_summary": "2026-12-23",
+  "last_daily_summary": null,
   "started": true,
-  "daily_date": "2026-12-23",
-  "daily_anchor_pnl": 0.09718339042848972,
+  "daily_date": "2026-12-24",
+  "daily_anchor_pnl": 0.09968777857725625,
   "telegram_chat_id": "7055440007"
 }
